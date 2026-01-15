@@ -12,8 +12,8 @@
 
  | Implementation | Language | |
 |--|--|--|
-| Nade-Kotlin | Kotlin / Java | *Kotlin lib built for the Icing Dialer* | 
 | Nade-Python | Python | *DryBox dependent, test build implementation* |
+| BT-Call | Flutter | *Nade encrypted Bluetooth calls, PoC mobile app* |
 | NDA | C++ (core) / Python (plugins) | *Nade-Python wrapper for Linux / Windows use* |
 
 ### Privacy and security in telecoms should not depend on internet availability.
